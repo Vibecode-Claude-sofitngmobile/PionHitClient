@@ -1,37 +1,40 @@
 # PionHitClient
 
-A client-side Fabric mod project for Minecraft Java Edition **1.21.11**.
+A client-side Fabric utility mod for Minecraft Java Edition **1.21.11**.
 
-## Current state
+## Implemented
+- Fabric client entrypoint.
+- Right Shift opens the in-game client menu.
+- FPS HUD with an in-menu ON/OFF toggle.
+- Lightweight client module registry and local practice-session counter.
 
-This repository contains the initial Java/Fabric project scaffold:
-- Fabric client entrypoint
-- Small client-module base class and registry
-- FPS information module placeholder
-- Local practice-session tracker placeholder
+## Planned
+- Config persistence.
+- More HUD widgets and visual settings.
+- Offline-only aim-training exercises that do not steer the player's view or automate attacks.
 
-The HUD and in-game settings screen are not implemented yet. This is source code, not a finished or tested JAR.
+## Build
+Requirements: Java 21 and Gradle.
 
-## Build requirements
-
-- Java 21
-- Gradle
-- Internet access for Gradle to download Minecraft and Fabric dependencies
-
-From the repository directory, run:
+From the project directory:
 
 ```sh
 gradle build
 ```
 
-The output JAR will be in `build/libs/`.
+The remapped JAR is written to `build/libs/`.
 
-## Project package
+## Versions
+- Minecraft: 1.21.11
+- Fabric Loader: 0.18.4
+- Fabric API: 0.141.1+1.21.11
+- Java: 21
 
-`dev.pionhit.client`
-
-Mod ID: `pionhitclient`
+## Controls
+Default menu key: Right Shift. It can be changed in **Options → Controls → Key Binds → PionHitClient**.
 
 ## Scope
+PionHitClient is a client-side UI, HUD and practice utility project. It does not automate combat or aim at other players.
 
-The project is intended for client-side interface, performance information, configuration, and local practice tools. It does not implement automated combat or automated aiming at other players.
+## License
+MIT
