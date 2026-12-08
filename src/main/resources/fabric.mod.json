@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "pionhitclient",
+  "version": "${version}",
+  "name": "PionHitClient",
+  "description": "A client-side Fabric utility mod with configurable HUD and practice tools.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pionhit.client.PionHitClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
